@@ -1,0 +1,20 @@
+headroom.py
+  s_c8071143b58216::t_314a342e849b11 1
+  s_c8071143b58216::t_504adc6a797b41 2-87
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ff868053ea985bce1c39d9add801776c6f2de94a",
+  "prompts": {},
+  "sessions": {
+    "s_c8071143b58216": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "90e6c2e0-c5b8-402c-8a5a-7986f470e705",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "teolin <teolin@gmail.com>"
+    }
+  }
+}
